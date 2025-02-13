@@ -17,13 +17,8 @@
 * [Önálló feladatok](#onallo)
 * [Szorgalmi feladatok](#szorgalmi)
 
-### Cheat sheets
-- [https://github.com/iwasrobbed/Swift-CheatSheet](https://github.com/iwasrobbed/Swift-CheatSheet)
-- [https://www.raywenderlich.com/73967/swift-cheat-sheet-and-quick-reference](https://www.raywenderlich.com/73967/swift-cheat-sheet-and-quick-reference)
-
-### *Style guide*
-* Egy lehetséges *style guide* és kódolólási konvenció szabályzat (nem szentírás!): [The Official raywenderlich.com Swift Style Guide](https://github.com/raywenderlich/swift-style-guide)
-* Folyamatban van egy hivatalos style guide és formatter kidolgozása is, egyelőre még tervezés alatt: [SE-0250](https://github.com/apple/swift-evolution/blob/master/proposals/0250-swift-style-guide-and-formatter.md)
+### Hivatalos Swift dokumentáció
+[swift.org](https://www.swift.org/documentation/tspl/)
 
 ## Bemutatkozás <a id="bemutatkozas"></a>
 * A laborok `70%`-án kötelező a részvétel. (Idén ez `8` labort jelent.) Minden labor végén fel kell tölteni a `Teams Assignment`-hez az elkészült laborfeladatot, aki ezt nem teszi meg, annak érvénytelen a laborja. A laborfeladatok végén találhatóak szorgalmi feladatok, amik elvégzésével plusz pontot szerezhető, ami beleszámít az év végi jegybe (+1 pont laboronként).
