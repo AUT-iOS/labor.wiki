@@ -40,7 +40,8 @@ struct MyDetailView: View {
 
 A `NavigationLink`-en belül bármilyen `View`-t átadhatunk. A fenti példában ez egyszerű `Text`. Arra viszont, fel kell készülni, hogy az átadott nézet teljes képernőn fog megjelenni, ahogy az az alábbi képen is látható.
 
-KÉP IDE
+<img src="labor_04/img/Image0.png" alt="01" style="width:20%; height:auto;">
+<img src="labor_04/img/Image1png" alt="02" style="width:20%; height:auto;">
 
 ### Navigation Stack
 
