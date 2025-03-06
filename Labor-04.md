@@ -362,6 +362,9 @@ struct MyTabsView: View {
 ## 4. Labor feladat
 A feladat egy SwiftUI alkalmazás készítése, amely Tab bart használ, két listaelemeket tartalmazó tabból és egy részletes nézetből áll. Az adatok között adatkötést kell alkalmazni.
 
+![](labor_04/img/HF_1.png)
+![](labor_04/img/HF_2.png)
+
 Támpontok:
 
 - Használj NavigationStack-et a navigációhoz.
