@@ -51,10 +51,10 @@ func isPrime(_ n: Int) -> Bool {
   - Legyen egy gomb, amely elindítja vagy megszakítja a számítást.
 - Gomb színe és szövege változzon a státusztól függően (pl. Kék = Start, Piros = Cancel).
 
-<p float="left">
-  <img src="labor_09/img/running.png" alt="01" style="width: 40%;"/>
-  <img src="labor_09/img/result.png" alt="01" style="width: 40%;"/>
-</p>
+<div style="display: flex; gap: 10px;">
+  <img src="labor_09/img/running.png" alt="running" style="width: 40%;" />
+  <img src="labor_09/img/result.png" alt="result" style="width: 40%;" />
+</div>
 
 ### 3. Értesítés küldése
 - Kérj engedélyt értesítésre a felhasználótól, pl. amikor a nézet megjelenik (`onAppear`).
