@@ -298,3 +298,11 @@ Tippek:
 
 - A Command+K paranccsal lehet megjeleníteni / eltűntetni a szoftveres billentyűzetet. Ha a számító billentyűzeten kezdtek el írni, a szoftveres automatikusan el fog tűnni. Amikor feljön a billentyűzet, nem takarja ki a UI elemeket? Miért?
 - Használjuk a Command+Nyilak parancsokat a szimulátor elforgatásához! Fekve is jól néz ki az alkalmazás?
+
+### Önálló feladatok
+
+Lehessen állítani a teendők fontosságát! Dokumentáció [itt](https://developer.apple.com/documentation/swiftui/picker). A megvalósítás lépései:
+
+- Készíts egy enum-ot a fontosság lehetséges értékeivel! Az enum-nak legyen String associated value-ja, legyen CaseIterable (hogy értékein mint egy tömbön, végig lehessen iterálni), és legyen identifiable, amihez egy id kell majd: `var id: Self { self }`.
+- A TODO-kat reprezentáló struktúrához adj hozzá egy priority változót!
+- A cellákba rakj Picker-t! Tipp: a `.labelsHidden()` modifier-rel jobban fog kinézni!
