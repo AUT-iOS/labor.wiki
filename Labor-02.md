@@ -303,6 +303,6 @@ Tippek:
 
 Lehessen állítani a teendők fontosságát! Dokumentáció [itt](https://developer.apple.com/documentation/swiftui/picker). A megvalósítás lépései:
 
-- Készíts egy enum-ot a fontosság lehetséges értékeivel! Az enum-nak legyen String associated value-ja, legyen CaseIterable (hogy értékein mint egy tömbön, végig lehessen iterálni), és legyen identifiable, amihez egy id kell majd: `var id: Self { self }`.
+- Készíts egy enum-ot a fontosság lehetséges értékeivel! Az enum-nak legyen String raw value-ja, legyen CaseIterable (hogy értékein mint egy tömbön, végig lehessen iterálni), és legyen identifiable, amihez egy id kell majd: `var id: Self { self }`.
 - A TODO-kat reprezentáló struktúrához adj hozzá egy priority változót!
 - A cellákba rakj Picker-t! Tipp: a `.labelsHidden()` modifier-rel jobban fog kinézni!
