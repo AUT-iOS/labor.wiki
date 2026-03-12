@@ -6,7 +6,8 @@ Ezen a laboron az alkalmazáson belüli navigációval foglalkozunk.
 
 Kezdésnek töltsük le az alábbi linkről a kiinduló projektet, mely az előző labor végi állapotot tükrözi. 
 
-LINK
+[MyTodo_kiindulo.zip](https://github.com/user-attachments/files/25929638/MyTodo_kiindulo.zip)
+
 
 ## Részletes nézet kialakítása
 
@@ -28,7 +29,7 @@ LINK
 
 Hozzuk létre a következő UI-t:
 
-KÉPET
+<img width="238" height="449" alt="Képernyőfotó 2026-03-10 - 17 12 58" src="https://github.com/user-attachments/assets/d7f74793-aae2-422b-bf01-51516e31da8d" />
 
 Ehhez a következőket kell hozzáadnunk:
 
@@ -191,7 +192,8 @@ Nézzük, mit is vettünk fel pontosan:
 
 Valósítsd meg az alábbi kinézetet:
 
-KÉP
+<img width="288" height="168" alt="Képernyőfotó 2026-03-12 - 8 30 34" src="https://github.com/user-attachments/assets/772205d3-848c-4beb-b613-8ed98e4dfcc3" />
+
 
 Tippek:
 
@@ -244,7 +246,7 @@ Ezután már csak ezt a monstrumot kell ráaggatni a `List`-re:
 
 ```
 .navigationDestination(for: UUID.self) { id in
-    if let $task = $viewModel.tasks.first(where: { $0.id == id }) {
+    if let $task = // TODO: kikeresni a megadott taskot az id alapján {
         TodoDetailView(task: $task, viewModel: viewModel)
     } else {
         ContentUnavailableView {
