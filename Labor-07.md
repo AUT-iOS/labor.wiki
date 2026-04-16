@@ -1,4 +1,4 @@
-# `iOS` alapú szoftverfejlesztés - Labor `11`
+# `iOS` alapú szoftverfejlesztés - Labor `7`
 
 ## A labor témája
 
@@ -6,10 +6,10 @@
   * [SwiftUI - CoreData](#swiftui-coredata)
   * [NewItemView](#newItemView)
   * [UIKit - ImagePicker](#imagePciker)
-* [További vezetett feladatok](#tovabbi)
+* [További önálló feladatok](#tovabbi)
   * [ManagedObject manuális létrehozás](#managedobject-manual)
   * [Képek mentése és betöltése](#filemanager)
-* [Önálló feladatok](#onallo-feladatok)
+* [Szorgalmi feladatok](#szorgalmi-feladatok)
 
 ## ImagedNotes <a id="imagednotes"></a>
 
@@ -378,8 +378,6 @@ offsets.map { items[$0] }.forEach{
 }
 ```
 
-## Önálló feladatok <a id="onallo-feladatok"></a>
+## Szorgalmi feladat <a id="szorgalmi-feladatok"></a>
 
-> Kategorizáljuk az egyes `Item`-eket. Vezessünk be egy új `Category` `Entity`-t, ami `Item`-eket tartalmaz.
-
-> Bővítsük ki az alkalmazást egy CategoryListView-val, ahol az egyes kategriákat tudjuk listázni. Ha kiválasztunk egy kategóriát, akkor navigáljon át az alkalmazás az adott `Category`-hoz tartozó `Item`-ek listájához.
+> Cseréld le a UIKit-es UIImagePicker-t a SwiftUI-os megfelelőjére. Dokumentáció: https://developer.apple.com/documentation/PhotoKit/bringing-photos-picker-to-your-swiftui-app 
