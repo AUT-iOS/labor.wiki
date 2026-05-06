@@ -179,12 +179,13 @@ Futtassuk az appot, forgassuk el a képernyőt! Most már mindenhogy jól kell k
 
 Alapból létrehozott az Xcode nekünk egy `ViewController` nevű osztályt, ami össze van kötve azzal a View Controllerrel, aminek a UI-át szerkesztettük. Keressük ezt meg ezt az osztályt. Nyissunk egy új editort Xcode-ban (Control + Command + T), egyik felén legyen az osztályunk, másik felén a Storyboard:
 
-<img width="1512" height="743" alt="Képernyőfotó 2026-05-06 - 21 29 04" src="https://github.com/user-attachments/assets/7147b4d0-aa4e-4ffb-8bf4-3d5f0a9eeebf" />
+<img width="1512" height="700" alt="Képernyőfotó 2026-05-06 - 21 29 04" src="https://github.com/user-attachments/assets/7147b4d0-aa4e-4ffb-8bf4-3d5f0a9eeebf" />
 
 
 Kössük össze a felvett UI elemeket a kóddal: hozzunk létre egy `IBOutlet`et `ViewController`ben az egyik `Text Field`hez! Ehhez jelöljük ki a felnti text fieldet, majd Control-t lenyomva húzzunk az osztályba (de ne a benne lévő metódusba):
 
-<img width="1512" height="982" alt="Képernyőfotó 2026-05-06 - 21 38 31" src="https://github.com/user-attachments/assets/f5ae0a12-24a8-4d0e-8aac-38ce05bab063" />
+<img width="1512" height="700" alt="Képernyőfotó 2026-05-06 - 21 38 31" src="https://github.com/user-attachments/assets/9871a91e-296c-42b7-af69-fc6872a30ebe" />
+
 
 
 Majd adjuk neki az `inputTextFieldA` nevet és kössük be:
