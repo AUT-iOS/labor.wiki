@@ -92,15 +92,18 @@ Alap fájlkezelő: *Finder*, hasonlóan működik mint Windows intéző.
 Külső USB eszköz csatlakoztatás után a `/Volumes/` mappába mountolódik automatikusan. A *Finder*ben és bárhol a standard fájlkezelő dialógusoknál a bal szélső gyorsmenüből a `Devices` részben érhetők el, de a `Desktop`on is megjelenik hozzájuk egy-egy ikon. Az USB-s eszközöket a kihúzás előtt unmountolni kell. (*Finder*ben a bal szélső menüben, az USB eszköz előtti kis "eject" ikon, vagy pedig jobb klikk után "Unmount". További lehetőség még az asztalon az USB-s eszközt a `Trash`-be húzni.)
 
 ## `Swift` alapismeretek <a id="swift-alapismeretek"></a>
-> Hozzunk létre egy új `Labor1.playground` fájlt a `student\Developer\labor_01` mappán belül!
+> Hozzunk létre egy új command line tool-t Labor1 néven!
 
-A `playground` egy interaktív fejlesztőkörnyezet, melyben minden sor/kifejezés értéke automatikusan kiértékelődik és megjelenik a jobb szélső panelen. Bár úgy tűnhet mintha egy interpretált nyelvvel dolgoznánk, valójában minden módosítás után újrafordul a teljes `playground`. A stabil futás és gyorsabb teljesítmény érdekében most kapcsoljuk ki az automatikus fordítást, mert ekkor félregépelés vagy hiányos implementáció esetén is elkezdhet fordulni, ami hibát fog eredményezni, valamint lassíthatja az `Xcode`-ot.
+<img width="715" height="489" alt="image" src="https://github.com/user-attachments/assets/41af6346-c1f5-4aca-93e2-8846bc672f53" />
+
+<img width="713" height="493" alt="image" src="https://github.com/user-attachments/assets/e6f11fa6-35fc-48c9-b493-7d4fda7eb3de" />
+
 
 A következőkben kipróbáljuk a `Swift` legfontosabb funkcióit.
 
 ### Osztályok definiálása és példányosítása <a id="osztalyok-def-es-peld"></a>
 
-> Hozzunk létre egy új, **GameCharacter** nevű osztályt, mely egy *játékos* adatait zárja egységbe.
+> Hozzunk létre egy új, **GameCharacter** nevű osztályt (Command+N parancs, majd Swift File-t válasszuk), mely egy *játékos* adatait zárja egységbe.
 
 ```swift
 class GameCharacter {
