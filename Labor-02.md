@@ -161,7 +161,7 @@ VStack {
 }
 ```
 
-De aki igazán sz@dista, megadhatja természetesen így is:
+De aki igazán elvetemült, megadhatja természetesen így is:
 
 `VStack(content: {return EmptyView()})`
 
