@@ -1,6 +1,6 @@
 # iOS Laboratórium 2
 
-## Vezetett rész: Egyszerű SwiftUI ToDo Alkalmazás <a id="todoApp"></a>
+## Egyszerű SwiftUI ToDo Alkalmazás <a id="todoApp"></a>
 Ebben a feladatban egy TODO alkalmazást fogunk felépíteni. Az alkalmazás képes lesz új feladatokat felvenni, a meglévőket elvégzettnek jelölni és törölni őket.
 
 <img width="514" height="976" alt="image" src="https://github.com/user-attachments/assets/e5ad194a-3ddd-431c-ae6d-51320b22a30c" />
@@ -299,7 +299,7 @@ Tippek:
 - A Command+K paranccsal lehet megjeleníteni / eltűntetni a szoftveres billentyűzetet. Ha a számító billentyűzeten kezdtek el írni, a szoftveres automatikusan el fog tűnni. Amikor feljön a billentyűzet, nem takarja ki a UI elemeket? Miért?
 - Használjuk a Command+Nyilak parancsokat a szimulátor elforgatásához! Fekve is jól néz ki az alkalmazás?
 
-### Önálló feladatok
+### További önálló feladatok
 
 Lehessen állítani a teendők fontosságát! Dokumentáció [itt](https://developer.apple.com/documentation/swiftui/picker). A megvalósítás lépései:
 
